@@ -1,17 +1,3 @@
-name: ScaleStudio Android APK & AAB Build
-
-on:
-push:
-branches: [ main, develop ]
-pull_request:
-branches: [ main ]
-workflow_dispatch:
-
-jobs:
-test-and-build-android:
-name: Run Tests & Build Debug/Release APK + AAB
-runs-on: ubuntu-latest
-
 steps:
   - name: Checkout Repository
     uses: actions/checkout@v4
